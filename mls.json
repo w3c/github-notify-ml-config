@@ -767,7 +767,8 @@
               "whatwg/html",
               "w3c/ttml2",
               "w3c/i18n-issues",
-              "w3c/tt-module-cjk-ext-1"
+              "w3c/tt-module-cjk-ext-1",
+              "w3c-cg/a11y-req-ja"
             ],
             "eventFilter": {
               "label": [
@@ -882,7 +883,8 @@
               "whatwg/html",
               "w3c/ttml2",
               "w3c/i18n-issues",
-              "w3c/tt-module-cjk-ext-1"
+              "w3c/tt-module-cjk-ext-1",
+              "w3c-cg/a11y-req-ja"
             ],
             "eventFilter": {
               "label": [
@@ -1066,7 +1068,8 @@
               "whatwg/html",
               "w3c/ttml2",
               "w3c/i18n-issues",
-              "w3c/tt-module-cjk-ext-1"
+              "w3c/tt-module-cjk-ext-1",
+              "w3c-cg/a11y-req-ja"
             ],
             "eventFilter": {
               "label": ["i18n-clreq", "i18n-jlreq", "i18n-klreq"]
@@ -1112,7 +1115,8 @@
               "whatwg/html",
               "w3c/ttml2",
               "w3c/i18n-issues",
-              "w3c/tt-module-cjk-ext-1"
+              "w3c/tt-module-cjk-ext-1",
+              "w3c-cg/a11y-req-ja"
             ],
             "eventFilter": { "label": ["i18n-jlreq"] }
           },
